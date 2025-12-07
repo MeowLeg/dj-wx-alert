@@ -1,0 +1,4 @@
+port = 4031
+db_path = "../dj-mqtt-msg/predict.db"
+appid = "wx65b15ebbd8bb518a"
+appsecret = "7808dc3850c0b2d3d3ed003dda3d9214"
